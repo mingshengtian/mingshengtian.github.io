@@ -478,6 +478,10 @@ a.pub-title:hover {
   font-variant-numeric: lining-nums;
 }
 
+.year-group--undated > .pub-list {
+  grid-column: 2;
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
   .page {
@@ -561,6 +565,10 @@ a.pub-title:hover {
   .year-group {
     grid-template-columns: 1fr;
     gap: 8px;
+  }
+
+  .year-group--undated > .pub-list {
+    grid-column: auto;
   }
 
   .pub-extra {
