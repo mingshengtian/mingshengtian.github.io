@@ -313,9 +313,10 @@ html[data-lang="zh"] .area-sub {
   line-height: 1.45;
 }
 
-a.pub-title:hover {
-  color: var(--navy);
-  text-decoration: none;
+a.journal:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
 }
 
 .pub-authors {
