@@ -249,8 +249,21 @@ ol {
 }
 
 /* ---------- research areas ---------- */
+.area {
+  scroll-margin-top: 84px;
+}
+
 .area + .area {
   margin-top: 48px;
+}
+
+.area > h3 + .pub-list {
+  margin-top: 16px;
+}
+
+.fn-gap {
+  display: inline-block;
+  width: 1.4em;
 }
 
 .area h3 {
