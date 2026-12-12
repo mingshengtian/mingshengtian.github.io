@@ -17,7 +17,7 @@ Copy an existing `<li class="pub">` block:
 <li class="pub">
   <span class="pub-title">Paper Title</span>
   <p class="pub-authors"><b>M. Tian</b><sup>*</sup>, A. Author<sup>*</sup>, and B. Author</p>
-  <p class="pub-venue"><a class="journal" href="https://doi.org/...">Physical Review Letters</a> <span class="num"><b>135</b>, 000000 (2026)</span><span class="pub-extra"><a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv</a></span></p>
+  <p class="pub-venue"><a class="journal" href="https://doi.org/...">Physical Review Letters</a> <span class="num"><b>135</b>, 000000 (2026)</span><span class="pub-extra"><a href="https://arxiv.org/pdf/XXXX.XXXXX">arXiv</a></span></p>
 </li>
 ```
 
