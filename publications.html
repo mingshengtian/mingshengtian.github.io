@@ -1,49 +1,36 @@
 <!DOCTYPE html>
-<html lang="en" data-lang="en" data-title-en="Publications · Mingsheng Tian" data-title-zh="论文列表 · Mingsheng Tian">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Publications · Mingsheng Tian</title>
     <meta name="description" content="Publications by Mingsheng Tian.">
-    <script>
-      (function () {
-        var l = null;
-        try { l = new URLSearchParams(location.search).get("lang"); } catch (e) {}
-        if (l === "zh" || l === "en") { try { localStorage.setItem("site-lang", l); } catch (e) {} }
-        else { try { l = localStorage.getItem("site-lang"); } catch (e) {} }
-        if (l !== "zh" && l !== "en") { l = /^zh/i.test(navigator.language || "") ? "zh" : "en"; }
-        document.documentElement.setAttribute("data-lang", l);
-        document.documentElement.lang = l === "zh" ? "zh-CN" : "en";
-      })();
-    </script>
-    <link rel="stylesheet" href="assets/css/style.css?v=20261211d">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261212">
   </head>
   <body>
     <header class="site-header">
       <nav class="top-nav" aria-label="Main">
         <a class="brand" href="index.html">Mingsheng Tian</a>
         <div class="nav-links">
-          <a href="index.html#about"><span class="en">About</span><span class="zh">关于我</span></a>
-          <a href="index.html#research"><span class="en">Research</span><span class="zh">研究方向</span></a>
-          <a class="nav-optional" href="index.html#education"><span class="en">Education</span><span class="zh">教育经历</span></a>
-          <a href="publications.html" aria-current="page"><span class="en">Publications</span><span class="zh">论文列表</span></a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#research">Research</a>
+          <a class="nav-optional" href="index.html#education">Education</a>
+          <a href="publications.html" aria-current="page">Publications</a>
         </div>
-        <button class="lang-toggle" type="button" data-lang-toggle>中文</button>
       </nav>
     </header>
 
     <main class="page page--single">
       <div class="page-head">
-        <h1><span class="en">Publications</span><span class="zh">论文列表</span></h1>
+        <h1>Publications</h1>
         <p>
-          <span class="en"><sup>*</sup> Equal contribution<span class="fn-gap"></span><sup>†</sup> Corresponding author</span>
-          <span class="zh"><sup>*</sup> 共同第一作者<span class="fn-gap"></span><sup>†</sup> 通讯作者</span>
+          <sup>*</sup> Equal contribution<span class="fn-gap"></span><sup>†</sup> Corresponding author
         </p>
       </div>
 
       <!-- Preprints -->
       <section id="preprints" class="pub-section">
-        <h2><span class="en">Preprints</span><span class="zh">预印本</span></h2>
+        <h2>Preprints</h2>
         <div class="year-group year-group--undated">
           <ul class="pub-list">
             <li class="pub">
@@ -67,7 +54,7 @@
 
       <!-- Journal articles -->
       <section id="journal-articles" class="pub-section">
-        <h2><span class="en">Journal Articles</span><span class="zh">期刊论文</span></h2>
+        <h2>Journal Articles</h2>
 
         <div class="year-group">
           <h3>2026</h3>
@@ -201,6 +188,5 @@
       <p>© 2026 Mingsheng Tian</p>
     </footer>
 
-    <script src="assets/js/site.js?v=20261211"></script>
   </body>
 </html>
